@@ -7,6 +7,8 @@ services:
     working_dir: /workspace
     volumes:
       - ../:/workspace:cached
+      # Dart
+      - /workspace/.dart_tool
       # IDE
       - /workspace/.idea
       - /workspace/.atom
