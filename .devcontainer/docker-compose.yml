@@ -9,6 +9,8 @@ services:
       - ../:/workspace:cached
       # Dart
       - /workspace/.dart_tool
+      # Mason
+      - /workspace/.mason
       # IDE
       - /workspace/.idea
       - /workspace/.atom
