@@ -1,0 +1,14 @@
+version: '3.8'
+services:
+  flutter_modules:
+    build:
+      context: ../
+      dockerfile: .devcontainer/flutter_modules/Dockerfile
+    working_dir: /workspace
+    volumes:
+      - ../:/workspace:cached
+      # IDE
+      - /workspace/.idea
+      - /workspace/.atom
+      - /workspace/.svn
+    command: sleep infinity
