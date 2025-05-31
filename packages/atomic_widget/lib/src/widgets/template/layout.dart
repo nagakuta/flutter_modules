@@ -31,33 +31,7 @@ abstract base class LayoutTemplateWidget extends SafeArea with AdaptiveWithLayou
           final BuildContext context,
           final BoxConstraints constraints,
         ) =>
-            switch (LayoutType.fromConstraints(constraints)) {
-          LayoutType.desktop => buildDesktop(context) ??
-              buildLargeTablet(context) ??
-              buildSmallTablet(context) ??
-              buildLargeHandset(context) ??
-              buildMediumHandset(context) ??
-              buildSmallHandset(context) ??
-              buildTemplate(context),
-          LayoutType.largeTablet => buildLargeTablet(context) ??
-              buildSmallTablet(context) ??
-              buildLargeHandset(context) ??
-              buildMediumHandset(context) ??
-              buildSmallHandset(context) ??
-              buildTemplate(context),
-          LayoutType.smallTablet => buildSmallTablet(context) ??
-              buildLargeHandset(context) ??
-              buildMediumHandset(context) ??
-              buildSmallHandset(context) ??
-              buildTemplate(context),
-          LayoutType.largeHandset => buildLargeHandset(context) ??
-              buildMediumHandset(context) ??
-              buildSmallHandset(context) ??
-              buildTemplate(context),
-          LayoutType.mediumHandset =>
-            buildMediumHandset(context) ?? buildSmallHandset(context) ?? buildTemplate(context),
-          LayoutType.smallHandset => buildSmallHandset(context) ?? buildTemplate(context),
-        },
+            resolveLayout(context, constraints) ?? buildTemplate(context),
       );
 
   /// Build a template widget.

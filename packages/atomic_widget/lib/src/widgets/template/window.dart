@@ -31,23 +31,7 @@ abstract base class WindowTemplateWidget extends SafeArea with AdaptiveWithWindo
           final BuildContext context,
           final BoxConstraints constraints,
         ) =>
-            switch (WindowType.fromConstraints(constraints)) {
-          WindowType.extraLarge => buildExtraLarge(context) ??
-              buildLarge(context) ??
-              buildExpanded(context) ??
-              buildMedium(context) ??
-              buildCompact(context) ??
-              buildTemplate(context),
-          WindowType.large => buildLarge(context) ??
-              buildExpanded(context) ??
-              buildMedium(context) ??
-              buildCompact(context) ??
-              buildTemplate(context),
-          WindowType.expanded =>
-            buildExpanded(context) ?? buildMedium(context) ?? buildCompact(context) ?? buildTemplate(context),
-          WindowType.medium => buildMedium(context) ?? buildCompact(context) ?? buildTemplate(context),
-          WindowType.compact => buildCompact(context) ?? buildTemplate(context),
-        },
+            resolveLayout(context, constraints) ?? buildTemplate(context),
       );
 
   /// Build a template widget.
