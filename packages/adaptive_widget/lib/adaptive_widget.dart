@@ -1,5 +1,6 @@
 import 'package:flutter/widgets.dart';
 
+import '/src/_extensions/box_constraints.dart';
 import '/src/_utils/types.dart';
 
 export '/src/_utils/device.dart';
@@ -34,7 +35,7 @@ base mixin AdaptiveWithLayoutType on StatelessWidget {
   /// Determine the layout based on the constraints.
   @protected
   Widget? resolveLayout(final BuildContext context, final BoxConstraints constraints) =>
-      switch (LayoutType.fromConstraints(constraints)) {
+      switch (constraints.layoutType) {
         LayoutType.desktop => buildDesktop(context) ??
             buildLargeTablet(context) ??
             buildSmallTablet(context) ??
@@ -89,7 +90,7 @@ base mixin AdaptiveWithWindowType on StatelessWidget {
   /// Determine the layout based on the constraints.
   @protected
   Widget? resolveLayout(final BuildContext context, final BoxConstraints constraints) =>
-      switch (WindowType.fromConstraints(constraints)) {
+      switch (constraints.windowType) {
         WindowType.extraLarge => buildExtraLarge(context) ??
             buildLarge(context) ??
             buildExpanded(context) ??
