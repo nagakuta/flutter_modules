@@ -3,9 +3,7 @@ part of '_widget.dart';
 /// Layout Template Widget
 abstract base class LayoutTemplateWidget extends SafeArea with AdaptiveWithLayoutType {
   // ignore: public_member_api_docs
-  const LayoutTemplateWidget({
-    super.key,
-  }) : super(child: const SizedBox.shrink());
+  const LayoutTemplateWidget({super.key}) : super(child: const SizedBox.shrink());
 
   @override
   bool get left => true;
