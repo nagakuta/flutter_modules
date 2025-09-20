@@ -141,11 +141,11 @@ packages:
     dependency: "direct main"
     description:
       path: "packages/cross_platform"
-      ref: "cross_platform-v0.1.0"
-      resolved-ref: "89b0417542d546edb27ad99e17114760d3f69110"
+      ref: "cross_platform-v0.1.1"
+      resolved-ref: dbce71d96182f70c3a2d627e17f72e71a55ddc90
       url: "https://github.com/nagakuta/flutter_modules.git"
     source: git
-    version: "0.1.0"
+    version: "0.1.1"
   crypto:
     dependency: transitive
     description:
