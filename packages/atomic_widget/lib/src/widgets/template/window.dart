@@ -3,9 +3,7 @@ part of '_widget.dart';
 /// Window Template Widget
 abstract base class WindowTemplateWidget extends SafeArea with AdaptiveWithWindowType {
   // ignore: public_member_api_docs
-  const WindowTemplateWidget({
-    super.key,
-  }) : super(child: const SizedBox.shrink());
+  const WindowTemplateWidget({super.key}) : super(child: const SizedBox.shrink());
 
   @override
   bool get left => true;

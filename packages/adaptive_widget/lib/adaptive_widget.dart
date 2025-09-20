@@ -36,21 +36,24 @@ base mixin AdaptiveWithLayoutType on StatelessWidget {
   @protected
   Widget? resolveLayout(final BuildContext context, final BoxConstraints constraints) =>
       switch (constraints.layoutType) {
-        LayoutType.desktop => buildDesktop(context) ??
-            buildLargeTablet(context) ??
-            buildSmallTablet(context) ??
-            buildLargeHandset(context) ??
-            buildMediumHandset(context) ??
-            buildSmallHandset(context),
-        LayoutType.largeTablet => buildLargeTablet(context) ??
-            buildSmallTablet(context) ??
-            buildLargeHandset(context) ??
-            buildMediumHandset(context) ??
-            buildSmallHandset(context),
-        LayoutType.smallTablet => buildSmallTablet(context) ??
-            buildLargeHandset(context) ??
-            buildMediumHandset(context) ??
-            buildSmallHandset(context),
+        LayoutType.desktop =>
+          buildDesktop(context) ??
+              buildLargeTablet(context) ??
+              buildSmallTablet(context) ??
+              buildLargeHandset(context) ??
+              buildMediumHandset(context) ??
+              buildSmallHandset(context),
+        LayoutType.largeTablet =>
+          buildLargeTablet(context) ??
+              buildSmallTablet(context) ??
+              buildLargeHandset(context) ??
+              buildMediumHandset(context) ??
+              buildSmallHandset(context),
+        LayoutType.smallTablet =>
+          buildSmallTablet(context) ??
+              buildLargeHandset(context) ??
+              buildMediumHandset(context) ??
+              buildSmallHandset(context),
         LayoutType.largeHandset =>
           buildLargeHandset(context) ?? buildMediumHandset(context) ?? buildSmallHandset(context),
         LayoutType.mediumHandset => buildMediumHandset(context) ?? buildSmallHandset(context),
@@ -60,9 +63,9 @@ base mixin AdaptiveWithLayoutType on StatelessWidget {
   /// Build a widget by layout type.
   @protected
   Widget buildLayout(final BuildContext context) => LayoutBuilder(
-        builder: (final BuildContext context, final BoxConstraints constraints) =>
-            resolveLayout(context, constraints) ?? build(context),
-      );
+    builder: (final BuildContext context, final BoxConstraints constraints) =>
+        resolveLayout(context, constraints) ?? build(context),
+  );
 }
 
 /// Adaptive with window type
@@ -91,11 +94,12 @@ base mixin AdaptiveWithWindowType on StatelessWidget {
   @protected
   Widget? resolveLayout(final BuildContext context, final BoxConstraints constraints) =>
       switch (constraints.windowType) {
-        WindowType.extraLarge => buildExtraLarge(context) ??
-            buildLarge(context) ??
-            buildExpanded(context) ??
-            buildMedium(context) ??
-            buildCompact(context),
+        WindowType.extraLarge =>
+          buildExtraLarge(context) ??
+              buildLarge(context) ??
+              buildExpanded(context) ??
+              buildMedium(context) ??
+              buildCompact(context),
         WindowType.large =>
           buildLarge(context) ?? buildExpanded(context) ?? buildMedium(context) ?? buildCompact(context),
         WindowType.expanded => buildExpanded(context) ?? buildMedium(context) ?? buildCompact(context),
@@ -106,7 +110,7 @@ base mixin AdaptiveWithWindowType on StatelessWidget {
   /// Build a widget by window type.
   @protected
   Widget buildLayout(final BuildContext context) => LayoutBuilder(
-        builder: (final BuildContext context, final BoxConstraints constraints) =>
-            resolveLayout(context, constraints) ?? build(context),
-      );
+    builder: (final BuildContext context, final BoxConstraints constraints) =>
+        resolveLayout(context, constraints) ?? build(context),
+  );
 }
