@@ -5,11 +5,11 @@ packages:
     dependency: "direct overridden"
     description:
       path: "packages/adaptive_widget"
-      ref: "adaptive_widget-v0.1.0"
-      resolved-ref: "3b1829dc1d49134e8daf25170b68d3d7d61d77b6"
+      ref: "adaptive_widget-v0.1.1"
+      resolved-ref: "73cf892c7d4d1ec83cf69137a5e7cc3334766d75"
       url: "https://github.com/nagakuta/flutter_modules.git"
     source: git
-    version: "0.1.0"
+    version: "0.1.1"
   async:
     dependency: transitive
     description:
@@ -24,7 +24,7 @@ packages:
       path: ".."
       relative: true
     source: path
-    version: "0.1.2"
+    version: "0.1.3"
   boolean_selector:
     dependency: transitive
     description:
@@ -61,11 +61,11 @@ packages:
     dependency: "direct overridden"
     description:
       path: "packages/cross_platform"
-      ref: "cross_platform-v0.1.0"
-      resolved-ref: "89b0417542d546edb27ad99e17114760d3f69110"
+      ref: "cross_platform-v0.1.1"
+      resolved-ref: dbce71d96182f70c3a2d627e17f72e71a55ddc90
       url: "https://github.com/nagakuta/flutter_modules.git"
     source: git
-    version: "0.1.0"
+    version: "0.1.1"
   cupertino_icons:
     dependency: "direct main"
     description:
